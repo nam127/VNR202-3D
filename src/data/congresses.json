@@ -1,0 +1,303 @@
+[
+  {
+    "id": "congress-1",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ I",
+    "organization": "Đảng Cộng sản Đông Dương",
+    "time": "Từ ngày 27/3 đến 31/3/1935",
+    "year": 1935,
+    "location": "Một ngôi nhà trên phố Quan Công, Ma Cao (Trung Quốc)",
+    "context": "Diễn ra trong điều kiện hoạt động bí mật cực kỳ nghiêm ngặt sau khi phong trào Xô viết Nghệ Tĩnh bị đàn áp",
+    "significance": "Đánh dấu sự phục hồi hệ thống tổ chức của Đảng từ Trung ương đến địa phương, thống nhất chương trình hành động cách mạng sau một thời gian bị tổn thất nặng nề",
+    "personnel": "Đại hội đã bầu Ban Chấp hành Trung ương Đảng và bầu đồng chí Lê Hồng Phong làm Tổng Bí thư",
+    "artifacts": [
+      {
+        "id": "doc-1",
+        "title": "Nghị quyết Đại hội I",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-I.png",
+        "position": [0, 1.2, -2]
+      }
+    ]
+  },
+  {
+    "id": "congress-2",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ II",
+    "organization": "Đảng Cộng sản Đông Dương",
+    "time": "Từ ngày 11/2 đến 19/2/1951",
+    "year": 1951,
+    "location": "Xã Vinh Quang, huyện Chiêm Hóa, tỉnh Tuyên Quang (thuộc chiến khu Việt Bắc)",
+    "context": "Diễn ra trong giai đoạn cuộc kháng chiến chống thực dân Pháp đang chuyển sang giai đoạn phản công mạnh mẽ",
+    "decisions": [
+      "Quyết định đưa Đảng ra hoạt động công khai",
+      "Đổi tên Đảng thành Đảng Lao động Việt Nam",
+      "Tách Đảng Cộng sản Đông Dương để thành lập các đảng riêng biệt tại Lào và Campuchia cho phù hợp với đặc thù mỗi nước"
+    ],
+    "personnel": "Đại hội đã bầu đồng chí Hồ Chí Minh làm Chủ tịch Đảng và đồng chí Trường Chinh làm Tổng Bí thư",
+    "artifacts": [
+      {
+        "id": "doc-2",
+        "title": "Nghị quyết Đại hội II",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-II.png",
+        "position": [2, 1.2, -4]
+      }
+    ]
+  },
+  {
+    "id": "congress-3",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ III",
+    "organization": "Đảng Lao động Việt Nam",
+    "time": "Từ ngày 5/9 đến 10/9/1960",
+    "year": 1960,
+    "location": "Thủ đô Hà Nội",
+    "strategicTasks": "Đại hội xác định rõ: Đưa miền Bắc tiến lên Chủ nghĩa xã hội (đóng vai trò quyết định nhất). Tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam (đóng vai trò quyết định trực tiếp)",
+    "fiveYearPlan": "Thông qua phương hướng và nhiệm vụ của kế hoạch 5 năm lần thứ nhất (1961-1965) về phát triển kinh tế và văn hóa",
+    "personnel": "Chủ tịch Hồ Chí Minh tiếp tục được bầu làm Chủ tịch Đảng. Đồng chí Lê Duẩn được bầu làm Bí thư thứ nhất Ban Chấp hành Trung ương Đảng",
+    "artifacts": [
+      {
+        "id": "doc-3",
+        "title": "Nghị quyết Đại hội III",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-III.png",
+        "position": [4, 1.2, -6]
+      }
+    ]
+  },
+  {
+    "id": "congress-4",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ IV",
+    "organization": "Đảng Lao động Việt Nam (trước khi đổi tên)",
+    "time": "Từ ngày 14/12 đến 20/12/1976",
+    "year": 1976,
+    "location": "Hội trường Ba Đình, Hà Nội",
+    "historicalMark": "Đây là 'Đại hội thống nhất đất nước'. Sau đại thắng mùa Xuân 1975, đây là kỳ đại hội đầu tiên toàn Đảng, toàn dân quy về một mối",
+    "decisions": [
+      "Quyết định đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam",
+      "Quy định chức danh lãnh đạo cao nhất của Đảng là Tổng Bí thư (thay cho chức danh Bí thư thứ nhất trước đó)"
+    ],
+    "goals": "Thông qua đường lối cách mạng xã hội chủ nghĩa trên phạm vi cả nước và kế hoạch 5 năm (1976-1980)",
+    "personnel": "Đồng chí Lê Duẩn được bầu làm Tổng Bí thư",
+    "artifacts": [
+      {
+        "id": "doc-4",
+        "title": "Nghị quyết Đại hội IV",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-IV.png",
+        "position": [6, 1.2, -8]
+      }
+    ]
+  },
+  {
+    "id": "congress-5",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ V",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 27/3 đến 31/3/1982",
+    "year": 1982,
+    "location": "Hội trường Ba Đình, Hà Nội",
+    "context": "Đất nước đang trong tình trạng khủng hoảng kinh tế - xã hội nghiêm trọng và chịu sự bao vây, cấm vận",
+    "decisions": [
+      "Đại hội đã điều chỉnh lại việc thực hiện kế hoạch 5 năm (1981-1985), tập trung vào phát triển nông nghiệp, coi nông nghiệp là mặt trận hàng đầu"
+    ],
+    "innovationMark": "Bắt đầu có những tìm tòi, khảo nghiệm thực tế để chuẩn bị cho công cuộc Đổi mới toàn diện sau này (Đại hội VI năm 1986)",
+    "personnel": "Đồng chí Lê Duẩn tiếp tục được bầu làm Tổng Bí thư",
+    "artifacts": [
+      {
+        "id": "doc-5",
+        "title": "Nghị quyết Đại hội V",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-V.png",
+        "position": [8, 1.2, -10]
+      }
+    ]
+  },
+  {
+    "id": "congress-6",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ VI",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 15/12 đến 18/12/1986",
+    "year": 1986,
+    "location": "Hội trường Ba Đình, Hà Nội",
+    "historicalMark": "Đây là 'Đại hội Đổi mới'. Với tinh thần 'Nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật', Đại hội đã xoay chuyển cục diện đất nước",
+    "decisions": [
+      "Xóa bỏ cơ chế tập trung quan liêu bao cấp, chuyển sang phát triển nền kinh tế hàng hóa nhiều thành phần vận hành theo cơ chế thị trường",
+      "Đưa ra Ba chương trình kinh tế lớn: Lương thực - thực phẩm; Hàng tiêu dùng; Hàng xuất khẩu"
+    ],
+    "significance": "Mở đường cho Việt Nam thoát khỏi khủng hoảng kinh tế trầm trọng và bắt đầu giai đoạn hội nhập quốc tế",
+    "personnel": "Đồng chí Nguyễn Văn Linh được bầu làm Tổng Bí thư (người được mệnh danh là 'kiến trúc sư' của công cuộc Đổi mới)",
+    "artifacts": [
+      {
+        "id": "doc-6",
+        "title": "Báo cáo Chính trị Đại hội VI",
+        "modelAsset": "/models/book.glb",
+        "imageAsset": "/assets/dh-VI.png",
+        "position": [10, 1.2, -12]
+      }
+    ]
+  },
+  {
+    "id": "congress-7",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ VII",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 24/6 đến 27/6/1991",
+    "year": 1991,
+    "location": "Hội trường Ba Đình, Hà Nội",
+    "historicalDocument": "Thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (Cương lĩnh năm 1991). Đây là văn kiện cực kỳ quan trọng, đặt nền móng lý luận cho con đường đi lên chủ nghĩa xã hội tại Việt Nam",
+    "ideology": "Lần đầu tiên Đảng nêu rõ: 'Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm kim chỉ nam cho hành động'",
+    "foreignRelations": "Đề ra chủ trương: 'Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển",
+    "personnel": "Đồng chí Đỗ Mười được bầu làm Tổng Bí thư (thay đồng chí Nguyễn Văn Linh)",
+    "artifacts": [
+      {
+        "id": "doc-7",
+        "title": "Cương lĩnh 1991",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-VII.png",
+        "position": [12, 1.2, -14]
+      }
+    ]
+  },
+  {
+    "id": "congress-8",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ VIII",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 28/6 đến 1/7/1996",
+    "year": 1996,
+    "location": "Hội trường Ba Đình, Hà Nội",
+    "historicalMark": "Đây được gọi là 'Đại hội đầy mạnh công nghiệp hóa, hiện đại hóa đất nước'",
+    "context": "Sau 10 năm thực hiện đổi mới (từ 1986), Việt Nam đã thoát khỏi khủng hoảng kinh tế - xã hội trầm trọng và bước vào giai đoạn phát triển mới",
+    "goals": "Xác định đưa nước ta cơ bản trở thành một nước công nghiệp vào năm 2020",
+    "personnel": "Đại hội đã bầu Ban Chấp hành Trung ương mới, tiếp tục khẳng định vai trò lãnh đạo của các nhà lãnh đạo chủ chốt thời điểm đó như Tổng Bí thư Đỗ Mười",
+    "artifacts": [
+      {
+        "id": "doc-8",
+        "title": "Nghị quyết Đại hội VIII",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-VIII.png",
+        "position": [14, 1.2, -16]
+      }
+    ]
+  },
+  {
+    "id": "congress-9",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ IX",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 19/4 đến 22/4/2001",
+    "year": 2001,
+    "location": "Hội trường Ba Đình, Hà Nội",
+    "centralTheme": "'Phát huy sức mạnh toàn dân tộc, tiếp tục đổi mới, đẩy mạnh công nghiệp hóa, hiện đại hóa, xây dựng và bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa'",
+    "context": "Đây là Đại hội đầu tiên của Việt Nam trong thế kỷ XXI",
+    "importantGoals": "Khẳng định mô hình Kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của nước ta trong thời kỳ quá độ",
+    "personnel": "Đại hội đã bầu đồng chí Nông Đức Mạnh làm Tổng Bí thư (thay đồng chí Lê Khả Phiêu)",
+    "artifacts": [
+      {
+        "id": "doc-9",
+        "title": "Nghị quyết Đại hội IX",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-IX.png",
+        "position": [16, 1.2, -18]
+      }
+    ]
+  },
+  {
+    "id": "congress-10",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ X",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 18/4 đến 25/4/2006",
+    "year": 2006,
+    "location": "Trung tâm Hội nghị Quốc gia, Hà Nội",
+    "theme": "'Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển'",
+    "breakthroughDecisions": "Cho phép đảng viên làm kinh tế tư nhân (một bước ngoặt tư duy quan trọng về kinh tế)",
+    "context": "Diễn ra trong giai đoạn Việt Nam đang hoàn tất các thủ tục cuối cùng để gia nhập Tổ chức Thương mại Thế giới (WTO)",
+    "personnel": "Đồng chí Nông Đức Mạnh tiếp tục được bầu làm Tổng Bí thư nhiệm kỳ thứ hai",
+    "artifacts": [
+      {
+        "id": "doc-10",
+        "title": "Nghị quyết Đại hội X",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-X.png",
+        "position": [18, 1.2, -20]
+      }
+    ]
+  },
+  {
+    "id": "congress-11",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ XI",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 12/1 đến 19/1/2011",
+    "year": 2011,
+    "location": "Trung tâm Hội nghị Quốc gia, Hà Nội",
+    "historicalDocument": "Thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011). Đây là kim chỉ nam chiến lược cho sự phát triển dài hạn của Việt Nam",
+    "strategicGoals": "Đề ra Chiến lược phát triển kinh tế - xã hội 2011-2020, tập trung vào ba 'khâu đột phá chiến lược': Thể chế kinh tế, nguồn nhân lực và kết cấu hạ tầng",
+    "personnel": "Đại hội đã bầu đồng chí Nguyễn Phú Trọng làm Tổng Bí thư lần đầu tiên",
+    "artifacts": [
+      {
+        "id": "doc-11",
+        "title": "Cương lĩnh bổ sung 2011",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-XI.png",
+        "position": [20, 1.2, -22]
+      }
+    ]
+  },
+  {
+    "id": "congress-12",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ XII",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 20/1 đến 28/1/2016",
+    "year": 2016,
+    "location": "Trung tâm Hội nghị Quốc gia, Hà Nội",
+    "slogan": "'Đoàn kết - Dân chủ - Kỷ cương - Đổi mới'",
+    "focus": "Đẩy mạnh công tác xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống và những biểu hiện 'tự diễn biến', 'tự chuyển hóa' trong nội bộ",
+    "economy": "Xác định mục tiêu phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại",
+    "personnel": "Đồng chí Nguyễn Phú Trọng được bầu tiếp tục giữ chức Tổng Bí thư nhiệm kỳ thứ hai",
+    "artifacts": [
+      {
+        "id": "doc-12",
+        "title": "Nghị quyết Đại hội XII",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-XII.png",
+        "position": [22, 1.2, -24]
+      }
+    ]
+  },
+  {
+    "id": "congress-13",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ XIII",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Từ ngày 25/1 đến 1/2/2021",
+    "year": 2021,
+    "location": "Trung tâm Hội nghị Quốc gia, Hà Nội",
+    "slogan": "'Đoàn kết - Dân chủ - Kỷ cương - Sáng tạo - Phát triển. So với Đại hội XII, khẩu hiệu này đã thêm hai chữ \"Sáng tạo\" và \"Phát triển\".'",
+    "longTermVision": "Đề ra mục tiêu đưa Việt Nam trở thành nước phát triển, thu nhập cao vào năm 2045 (kỷ niệm 100 năm thành lập nước)",
+    "focus": "Thúc đẩy chuyển đổi số quốc gia, phát triển kinh tế dựa trên khoa học công nghệ và đổi mới sáng tạo",
+    "personnel": "Đồng chí Nguyễn Phú Trọng tiếp tục được bầu làm Tổng Bí thư nhiệm kỳ thứ ba",
+    "artifacts": [
+      {
+        "id": "doc-13",
+        "title": "Nghị quyết Đại hội XIII",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-XIII.png",
+        "position": [24, 1.2, -26]
+      }
+    ]
+  },
+  {
+    "id": "congress-14",
+    "name": "Đại hội Đại biểu Toàn quốc lần thứ XIV",
+    "organization": "Đảng Cộng sản Việt Nam",
+    "time": "Đầu năm 2026",
+    "year": 2026,
+    "location": "Trung tâm Hội nghị Quốc gia, Hà Nội",
+    "strategicVision": "Đây là kỳ Đại hội có ý nghĩa đặc biệt, định hướng cho giai đoạn bứt phá để hướng tới kỷ niệm 100 năm thành lập Đảng (2030) và 100 năm thành lập nước (2045)",
+    "focus": "Tập trung vào việc hoàn thiện thể chế phát triển, thúc đẩy mạnh mẽ khoa học công nghệ, đổi mới sáng tạo và chuyển đổi xanh",
+    "personnel": "Đồng chí Tô Lâm (được Ban Chấp hành Trung ương khóa XIV bầu tiếp tục giữ chức Tổng Bí thư). Đại hội thực hiện công tác kiện toàn bộ máy lãnh đạo cho nhiệm kỳ mới (2026–2031) với yêu cầu về sự kế thừa và đổi mới.",
+    "artifacts": [
+      {
+        "id": "doc-14",
+        "title": "Dự thảo Văn kiện Đại hội XIV",
+        "modelAsset": "/models/document.glb",
+        "imageAsset": "/assets/dh-XIV.png",
+        "position": [26, 1.2, -28]
+      }
+    ]
+  }
+]
