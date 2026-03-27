@@ -15,20 +15,21 @@ function GalleryImage({ url }) {
   const texture = useTexture(url);
   
   return (
-    <mesh position={[0, 0, 0.08]}>
+    <mesh position={[0, 0, 0.1]}>
       <planeGeometry args={[2.55, 1.65]} />
       <meshStandardMaterial 
         map={texture} 
         emissive={texture} 
         emissiveIntensity={0.05} 
         polygonOffset 
-        polygonOffsetFactor={-1}
+        polygonOffsetFactor={-4}
+        polygonOffsetUnits={-4}
       />
     </mesh>
   );
 }
 
-function CongressFrame({ data, index, roomLength }) {
+function CongressFrame({ data, index, isLeftOverride, localIndex, roomLength }) {
   const setActiveCongressId = useMuseumStore((state) => state.setActiveCongressId);
   
   // Refs cho đèn và điểm mục tiêu để giải quyết lỗi Spotlight target trong React Three Fiber
@@ -39,14 +40,15 @@ function CongressFrame({ data, index, roomLength }) {
     if (spot1Ref.current && target1Ref.current) spot1Ref.current.target = target1Ref.current;
   });
   
-  // Tranh nảy qua trái - phải luân phiên
-  const isLeft = index % 2 === 0;
+  // Chuyển sang layout phân mảng: Ưu tiên dùng override nếu có
+  const isLeft = isLeftOverride !== undefined ? isLeftOverride : (index % 2 === 0);
   const x = isLeft ? -3.85 : 3.85;
   
-  // Sắp xếp Zig-Zag tịnh tiến dần về phía cuối, không xếp trực diện (khoảng cách 3.5m)
-  const spacing = 3.5;
+  // Sắp xếp tịnh tiến dần về phía cuối dựa trên localIndex (thay vì index tổng)
+  const spacing = 5.5;
   const startZ = -4.0;
-  const z = startZ - (index * spacing);
+  const useIndex = localIndex !== undefined ? localIndex : index;
+  const z = startZ - (useIndex * spacing);
   
   const rotationY = isLeft ? Math.PI / 2 : -Math.PI / 2;
   const { scene } = useGLTF('/models/fancy_picture_frame_01_4k.gltf/fancy_picture_frame_01_4k.gltf');
@@ -139,7 +141,7 @@ function CongressFrame({ data, index, roomLength }) {
         </Text>
       </group>
 
-      {/* Bảng thông tin nhỏ màu trắng nằm bên phải bức tranh chứa thông tin Ngày tháng và Địa điểm */}
+      {/* Bảng thông tin nhỏ màu trắng nằm bên phải bức tranh chứa thông tin Tên, Ngày tháng và Địa điểm */}
       <group position={[2.5, -0.3, 0.01]}>
         {/* Lớp đổ bóng (Shade/Shadow) đệm phía sau - Tạo hiệu ứng chiều sâu 3D mềm mại và gọn gàng hơn */}
         <mesh position={[0.02, -0.12, -0.01]}>
@@ -147,16 +149,47 @@ function CongressFrame({ data, index, roomLength }) {
           <meshBasicMaterial color="#000000" transparent opacity={0.1} />
         </mesh>
 
-        {/* Tấm bảng trắng Acrylic mỏng - Được kéo dài phần dưới để bao quát thông tin Địa điểm dài */}
-        <mesh position={[0, -0.01, 0]}>
-          <boxGeometry args={[1.1, 0.6, 0.01]} />
+        {/* Tấm bảng trắng Acrylic mỏng - Được nới dài để chứa trọn bộ 3 thông tin chính */}
+        <mesh position={[0, -0.05, 0]}>
+          <boxGeometry args={[1.1, 0.85, 0.01]} />
           <meshStandardMaterial color="#ffffff" roughness={1.0} />
         </mesh>
 
+        {/* Tiêu đề Tên Đại hội */}
+        <Text
+          position={[-0.5, 0.32, 0.01]}
+          fontSize={0.055}
+          color="#4e2c14"
+          fontStyle="italic"
+          fontWeight="bold"
+          maxWidth={1.0}
+          lineHeight={1.0}
+          textAlign="left"
+          anchorX="left"
+          anchorY="middle"
+        >
+          Tổ chức
+        </Text>
+
+        {/* Nội dung Tên Đại hội */}
+        <Text
+          position={[-0.5, 0.24, 0.01]}
+          fontSize={0.045}
+          color="#800000"
+          fontWeight="bold"
+          maxWidth={1.0}
+          lineHeight={1.0}
+          textAlign="left"
+          anchorX="left"
+          anchorY="middle"
+        >
+          {data.name || "CHƯA CẬP NHẬT"}
+        </Text>
+
         {/* Tiêu đề Thời gian */}
         <Text
-          position={[-0.5, 0.17, 0.01]}
-          fontSize={0.06}
+          position={[-0.5, 0.12, 0.01]}
+          fontSize={0.05}
           color="#4e2c14"
           fontStyle="italic"
           fontWeight="bold"
@@ -171,9 +204,9 @@ function CongressFrame({ data, index, roomLength }) {
 
         {/* Nội dung Thời gian */}
         <Text
-          position={[-0.5, 0.09, 0.01]}
-          fontSize={0.05}
-          color="#000000"
+          position={[-0.5, 0.04, 0.01]}
+          fontSize={0.045}
+          color="#111111"
           maxWidth={1.0}
           lineHeight={1.0}
           textAlign="left"
@@ -185,8 +218,8 @@ function CongressFrame({ data, index, roomLength }) {
 
         {/* Tiêu đề Địa điểm */}
         <Text
-          position={[-0.5, -0.05, 0.01]}
-          fontSize={0.06}
+          position={[-0.5, -0.09, 0.01]}
+          fontSize={0.05}
           color="#4e2c14"
           fontStyle="italic"
           fontWeight="bold"
@@ -201,11 +234,11 @@ function CongressFrame({ data, index, roomLength }) {
 
         {/* Nội dung Địa điểm */}
         <Text
-          position={[-0.5, -0.13, 0.01]}
-          fontSize={0.05}
-          color="#000000"
+          position={[-0.5, -0.17, 0.01]}
+          fontSize={0.045}
+          color="#111111"
           maxWidth={1.0}
-          lineHeight={1.1} // Giữ dãn dòng nhẹ cho địa điểm vì thường dài nhiều dòng
+          lineHeight={1.1} 
           textAlign="left"
           anchorX="left"
           anchorY="top"
@@ -359,9 +392,11 @@ export default function GalleryRoom() {
 
   const currentRoom = roomDataDict[activeRoomIndex || 0];
   const itemCount = currentRoom.data.length;
-  const zSpacing = 3.5; // Khoảng cách giãn cách giữa mỗt tranh 
-  // Zig-zag: tất cả tranh xếp nối đuôi nhau zSpacing (bên trái rồi đến bên phải)
-  const roomLength = (itemCount * zSpacing) + 6; 
+  const zSpacing = 5.5; // Tăng khoảng cách để tránh đè lên bảng thông tin (White Board) của tranh trước
+  // Layout phân mảng 2 bên: n nửa đầu bên trái, n nửa sau bên phải -> Chiều dài phòng giảm đi 1 nửa
+  const halfPoint = Math.ceil(itemCount / 2);
+  // Tính toán chiều dài phòng gọn gàng hơn: Khoảng cách giữa các tranh + 8.5m đệm (4m đầu, 4.5m cuối)
+  const roomLength = (Math.max(0, halfPoint - 1) * zSpacing) + 8.5; 
 
   // Tải 3 Textures chính cho phần còn lại (Gian 3, 4)
   const { materials: floorMatDataDefault } = useGLTF('/textures/painted_plaster_wall_4k.gltf/painted_plaster_wall_4k.gltf');
@@ -553,11 +588,13 @@ export default function GalleryRoom() {
         </mesh>
       ))}
 
-      {/* Dựng tranh các kỳ Đại hội của phòng đó theo chuẩn layout zig-zag */}
+      {/* Dựng tranh các kỳ Đại hội: Nửa đầu bám tường Trái, Nửa sau bám tường Phải */}
       {currentRoom.data.map((item, index) => {
-        const isLeft = index % 2 === 0;
-        const spacing = 3.5;
-        const z = -4.0 - (index * spacing);
+        const halfPoint = Math.ceil(itemCount / 2);
+        const isLeft = index < halfPoint;
+        const localIndex = isLeft ? index : index - halfPoint;
+        const spacing = 5.5;
+        const z = -4.0 - (localIndex * spacing);
 
         return (
           <group key={item.id}>
@@ -569,7 +606,8 @@ export default function GalleryRoom() {
             {/* Đèn fixture duy nhất chiếu ngay chính giữa tranh */}
             <SpotLightFixture position={[isLeft ? -2.5 : 2.5, 5.2, z]} rotation={[0, isLeft ? -Math.PI/2 : Math.PI/2, 0]} />
             
-            <CongressFrame data={item} index={index} roomLength={roomLength} />
+            {/* Truyền isLeft và localIndex vào để CongressFrame dựng đúng vị trí */}
+            <CongressFrame data={item} index={index} isLeftOverride={isLeft} localIndex={localIndex} roomLength={roomLength} />
           </group>
         );
       })}

@@ -20,9 +20,10 @@ export default function PlayerController({ controlsRef }) {
     const currentRoom = roomDataDict[activeRoomIndex] || roomDataDict[0];
     const itemCount = currentRoom.data.length;
     
-    // Phải khớp với công thức ZigZag roomLength trong GalleryRoom
-    const zSpacing = 3.5;
-    const roomLength = (itemCount * zSpacing) + 6;
+    // Phải khớp với công thức Phân mảng (Section) roomLength trong GalleryRoom
+    const zSpacing = 5.5;
+    const halfPoint = Math.ceil(itemCount / 2);
+    const roomLength = (Math.max(0, halfPoint - 1) * zSpacing) + 8.5;
     
     return {
       minX: -3.5,
