@@ -171,7 +171,7 @@ function CongressFrame({ data, index, isLeftOverride, localIndex, roomLength }) 
           Tổ chức
         </Text>
 
-        {/* Nội dung Tên Đại hội */}
+        {/* Nội dung Tổ chức */}
         <Text
           position={[-0.5, 0.24, 0.01]}
           fontSize={0.045}
@@ -183,7 +183,7 @@ function CongressFrame({ data, index, isLeftOverride, localIndex, roomLength }) 
           anchorX="left"
           anchorY="middle"
         >
-          {data.name || "CHƯA CẬP NHẬT"}
+          {data.organization || "CHƯA CẬP NHẬT"}
         </Text>
 
         {/* Tiêu đề Thời gian */}
