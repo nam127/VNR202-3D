@@ -33,7 +33,13 @@ export default function Scene() {
       {/* Ánh sáng nền: Hổ phách trầm — tối hơn, bí mật hơn, tôn vinh ánh sáng từ các bức tranh */}
       <ambientLight intensity={0.3} color="#443322" />
       {/* Ánh sáng hướng: Vàng nâu mờ ảo — đổ bóng nhẹ */}
-      <directionalLight position={[10, 15, 10]} intensity={0.5} castShadow color="#8b5a2b" />
+      <directionalLight 
+        position={[10, 15, 10]} 
+        intensity={0.5} 
+        castShadow 
+        color="#8b5a2b" 
+        shadow-bias={-0.001}
+      />
       
       {/* Môi trường hoàng hôn (sunset/warm) tạo cảm giác bảo tàng cổ điển */}
       <Suspense fallback={null}>

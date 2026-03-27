@@ -15,15 +15,15 @@ function GalleryImage({ url }) {
   const texture = useTexture(url);
   
   return (
-    <mesh position={[0, 0, 0.1]}>
+    <mesh position={[0, 0, 0.057]} renderOrder={1}>
       <planeGeometry args={[2.55, 1.65]} />
       <meshStandardMaterial 
         map={texture} 
         emissive={texture} 
         emissiveIntensity={0.05} 
         polygonOffset 
-        polygonOffsetFactor={-4}
-        polygonOffsetUnits={-4}
+        polygonOffsetFactor={-1.0}
+        polygonOffsetUnits={-1.0}
       />
     </mesh>
   );
@@ -55,7 +55,13 @@ function CongressFrame({ data, index, isLeftOverride, localIndex, roomLength }) 
   const frameScene = useMemo(() => {
     const cloned = scene.clone();
     cloned.traverse((child) => {
-      // Bỏ hoàn toàn việc gán "visible = false" vì tên nhầm lẫn sẽ làm tàng hình cả khung
+      // Ẩn mặt phẳng "Canvas" mặc định của model 3D một cách CẨN THẬN để tránh nháy đen
+      // Chỉ ẩn khi tên khớp chính xác, tránh ẩn nhầm toàn bộ khung tranh
+      const partName = child.name.toLowerCase();
+      if (child.isMesh && (partName === 'canvas' || partName === 'picture' || partName === 'photo')) {
+        child.visible = false;
+      }
+      
       if (child.isMesh && child.material) {
         child.material = child.material.clone();
         child.material.color = new THREE.Color("#4a3b2c"); // Darker, earthier brown
@@ -86,6 +92,7 @@ function CongressFrame({ data, index, isLeftOverride, localIndex, roomLength }) 
         scale={[4.6, 4.4, 2.0]} // Thu nhỏ khung tranh X/Y lại để ôm sát viền của các bức ảnh hơn
         onClick={() => setActiveCongressId(data.id)} 
         cursor="pointer"
+        frustumCulled={false}
       />
       
       {/* Phông nền vô hình bắt sự kiện nhấp chuột lót ở sau (phòng hờ primitive bắt click bị hở rỗng) */}
@@ -96,7 +103,7 @@ function CongressFrame({ data, index, isLeftOverride, localIndex, roomLength }) 
       
       {/* Nền ảnh thật sự — Gắn lên trên khung tranh thay vì bị chìm */}
       {data.artifacts && data.artifacts[0]?.imageAsset ? (
-        // Nâng Z lên 0.04 để đè lên bức tranh mặc định của model 3D (nếu có)
+        // Nâng Z nhẹ lên 0.057 để đè lên bức tranh mặc định của model 3D (nếu có)
         <GalleryImage url={data.artifacts[0].imageAsset} />
       ) : (
         <mesh position={[0, 0, 0.04]}>
@@ -588,11 +595,16 @@ export default function GalleryRoom() {
         </mesh>
       ))}
 
-      {/* Dựng tranh các kỳ Đại hội: Nửa đầu bám tường Trái, Nửa sau bám tường Phải */}
+      {/* Dựng tranh các kỳ Đại hội: Layout chữ U - Nửa đầu đi tới (Trái), Nửa sau đi giật lùi (Phải) */}
       {currentRoom.data.map((item, index) => {
         const halfPoint = Math.ceil(itemCount / 2);
         const isLeft = index < halfPoint;
-        const localIndex = isLeft ? index : index - halfPoint;
+        
+        // Logic chữ U: 
+        // - Bên trái: đi từ 0 -> halfPoint-1 (Tiến dần vào trong)
+        // - Bên phải: đi dật lùi từ cuối danh sách về đầu (Tạo thành vòng lặp chữ U)
+        const localIndex = isLeft ? index : (halfPoint - 1) - (index - halfPoint);
+        
         const spacing = 5.5;
         const z = -4.0 - (localIndex * spacing);
 
